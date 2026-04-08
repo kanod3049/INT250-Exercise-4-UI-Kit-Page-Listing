@@ -15,7 +15,7 @@
       </div>
     </div>
 
-    <div class="bg-white my-8 mx-120 p-8 rounded-xl shadow-md ">
+    <div class="bg-white my-8 mx-60 p-8 rounded-xl shadow-md ">
         <h2 class="text-xl font-bold mb-1">1. Buttons</h2>
         <p class="text-gray-500">Reusable action styles for primary, secondary, outline, and disabled states.</p>
         <div class="flex flex-wrap gap-5 mt-4">
@@ -26,7 +26,7 @@
         </div>
     </div>
 
-    <div class="bg-white my-8 mx-120 p-8 rounded-xl shadow-md ">
+    <div class="bg-white my-8 mx-60 p-8 rounded-xl shadow-md ">
         <h2 class="text-xl font-bold mb-1">2. Badges</h2>
         <p class="text-gray-500">Small reusable labels for category, state, or status indication.</p>
         <div class="flex flex-wrap gap-3 mt-4">
@@ -37,7 +37,7 @@
         </div>
     </div>
 
-    <div class="bg-white my-8 mx-120 p-8 rounded-xl shadow-md ">
+    <div class="bg-white my-8 mx-60 p-8 rounded-xl shadow-md ">
         <h2 class="text-xl font-bold mb-1">3. Alerts</h2>
         <p class="text-gray-500">Reusable feedback messages for success, warning, and error states.</p>
         <div class="space-y-4 mt-4">
@@ -47,7 +47,7 @@
         </div>
     </div>
     
-    <div class="bg-white my-8 mx-120 p-8 rounded-xl shadow-md ">
+    <div class="bg-white my-8 mx-60 p-8 rounded-xl shadow-md ">
         <h2 class="text-xl font-bold mb-1">4. Form Controls</h2>
         <p class="text-gray-500">Consistent form patterns with labels, helper text, and validation style.</p>
         <div class=" mt-6 space-y-5">
@@ -80,7 +80,7 @@
         </div>
     </div>
     
-    <div class="bg-white my-8 mx-120 p-8 rounded-xl shadow-md ">
+    <div class="bg-white my-8 mx-60 p-8 rounded-xl shadow-md ">
         <h2 class="text-xl font-bold mb-1">5. Cards</h2>
         <p class="text-gray-500">Responsive card layout for reusable content blocks such as event, profile, or product cards.</p>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
@@ -102,7 +102,7 @@
         </div>
     </div>
 
-    <div class="bg-white my-8 mx-120 p-8 rounded-xl shadow-md"> <h2 class="text-xl font-bold mb-1">6. Responsive Layout Example</h2>
+    <div class="bg-white my-8 mx-60 p-8 rounded-xl shadow-md"> <h2 class="text-xl font-bold mb-1">6. Responsive Layout Example</h2>
         <p class="text-gray-500">A reusable section layout with content on the left and summary panel on the right.</p>
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
